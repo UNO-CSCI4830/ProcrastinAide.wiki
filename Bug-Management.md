@@ -1,6 +1,6 @@
 # Bug Management Strategy
 
-#1. Bug Lifecycle Process
+##1. Bug Lifecycle Process
 1.  **Identification:** A team member identifies a bug and creates a GitHub Issue labeled `bug`.
 2.  **Triage:** The bug is assigned a severity level and assigned to a developer.
 3.  **Fixing:** The developer fixes the bug in a dedicated branch.
