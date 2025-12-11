@@ -11,6 +11,6 @@ Joseph - Updated Routing, Authentication, login, and register, and set up the Fi
 Kaleb - Session History, Task-List (being able to update and edit the tasks), also added that when a task is checked, it will show in completed and incompleted. 
 Ryan - Pomodoro Timer, JSON trivia questions, UI, and Backend. 
 Faith - 
-Jake - 
+Jake - Authentication guards, login, register, and get the username to match the registered email.
 Zach - 
 Twah -
