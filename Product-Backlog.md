@@ -13,15 +13,19 @@ Product Backlog
 | **FR-06** | As a Student, I want my assignments to be automatically prioritized by due date and grade weight, so that I can focus on the most important tasks first. | 🟡 Medium | Sprint 2 | **Done** | [#27](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/27) |
 | **FR-07** | As a Student, I want to be able to edit my tasks in case anything changes, like the due date. | 🟡 Medium | Sprint 2 | **Done** | [#28](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/28) |
 | **FR-08** | As a Student, I want to be able to configure my pomodoro length to meet my needs. | 🟡 Medium | Sprint 2 | **Done** | [#29](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/29) |
-| **FR-09** | As a Student, I want to know what assignment i should work on next based on its priority. | 🟡 Medium | Sprint 2 | **Done** | [#30](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/30) |
-| **FR-09** | As a Student, I want to be notified of when my timer is up, when assignments are due, and other important aspects | 🟡 Medium | Sprint 2 | **Done** | [#46](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/46) |
-| **FR-09** | As a Student, I want an indicator of when I have made progress | 🟡 Medium | Sprint 2 | **Done** | [#47](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/47) |
-| **FR-09** | As a Student, I want to a recap of what I have worked on for this week, so that i can refresh my mind. | 🟡 Medium | Sprint 2 | **Done** | [#48](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/48) |
-| **FR-09** | As a Student, I want to know how many days I have checked into the app. or have performed tasks. | 🟡 Medium | Sprint 2 | **Done** | [#49](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/49) |
+| **FR-10** | As a Student, I want to know what assignment i should work on next based on its priority. | 🟡 Medium | Sprint 2 | **Done** | [#30](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/30) |
+| **FR-11** | As a Student, I want to be notified of when my timer is up, when assignments are due, and other important aspects | 🟡 Medium | Sprint 2 | **Done** | [#46](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/46) |
+| **FR-12** | As a Student, I want an indicator of when I have made progress | 🟡 Medium | Sprint 2 | **Done** | [#47](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/47) |
+| **FR-13** | As a Student, I want to a recap of what I have worked on for this week, so that i can refresh my mind. | 🟡 Medium | Sprint 2 | **Done** | [#48](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/48) |
+| **FR-14** | As a Student, I want to know how many days I have checked into the app. or have performed tasks. | 🟡 Medium | Sprint 2 | **Done** | [#49](https://github.com/UNO-CSCI4830/ProcrastinAide/issues/49) |
 
 ## 2. Non-Functional Requirements (NFRs)
 *System attributes such as security, reliability, performance, and maintainability.*
 
 | ID | Requirement Description | Priority | Status | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **NFR-01** | fill in later | 🔴 High | **Met** |  |
+| **NFR-01** | Route Security & State Consistency: The application must utilize Route Guards to prevent unauthorized access to protected pages and maintain a persistent Authentication State Signal across all client-side navigation. | 🔴 High | **Met** | N/A |
+| **NFR-02** | Data Security: Firestore Security Rules must be configured so that a logged-in student can only read and write their own task data. | 🔴 High | **Met** | Verified via Security Rules Unit Test |
+| **NFR-03** | Data Availability: Trivia questions must be loaded from a local JSON file to ensure instant access without requiring an API call or internet connection. | 🟡 Medium | **Met** | Constraint: Content must be filtered to exclude sensitive topics|
+| **NFR-04** | Offline Availability: The application must allow users to initiate and complete a Pomodoro study session and access locally cached tasks while the device has zero network connectivity. | 🔴 High | **Met** | N/A |
+| **NFR-05** | Session Recoverability: The system must persist the state of an active session (remaining time and current task) upon termination, allowing the user to resume exactly where they left off. | 🟡 Medium | **In Progress** | N/A|
