@@ -13,4 +13,4 @@ Ryan - Pomodoro Timer, JSON trivia questions, UI, and Backend.
 Faith - 
 Jake - Authentication guards, login, register, and get the username to match the registered email.
 Zach - 
-Twah -
+Twah - Create/Read/Complete task, Algo for task recommendation, task recommendation, weekly recap
